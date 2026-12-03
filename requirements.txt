@@ -1,0 +1,16 @@
+numpy>=2.0
+scipy>=1.13
+pandas>=2.2
+scikit-learn>=1.5
+torch>=2.4
+mne>=1.8
+moabb>=1.1
+braindecode>=1.8
+pyriemann>=0.6
+joblib>=1.4
+matplotlib>=3.9
+pyvista>=0.44
+pillow>=10.0
+lightgbm>=4.0
+xgboost>=2.0
+catboost>=1.2

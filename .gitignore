@@ -1,0 +1,7 @@
+datasets/
+results/checkpoints/
+results/predictions/*/
+!results/predictions/cogitate/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
