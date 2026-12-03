@@ -1,0 +1,74 @@
+{
+ "sub-006": {
+  "cbramod_cross": 0.7453703703703705,
+  "cbramod_ft": 0.712962962962963,
+  "cbramod_ea_cross": 0.6805555555555556,
+  "cbramod_ea_ft": 0.6712962962962963,
+  "labram_cross": 0.6018518518518519,
+  "labram_ft": 0.5833333333333334
+ },
+ "sub-007": {
+  "cbramod_cross": 0.587962962962963,
+  "cbramod_ft": 0.712962962962963,
+  "cbramod_ea_cross": 0.6435185185185185,
+  "cbramod_ea_ft": 0.7916666666666667,
+  "labram_cross": 0.5138888888888888,
+  "labram_ft": 0.5231481481481481
+ },
+ "sub-004": {
+  "cbramod_cross": 0.6203703703703703,
+  "cbramod_ft": 0.662037037037037,
+  "cbramod_ea_cross": 0.6296296296296297,
+  "cbramod_ea_ft": 0.6712962962962963,
+  "labram_cross": 0.5509259259259259,
+  "labram_ft": 0.5462962962962963
+ },
+ "sub-008": {
+  "cbramod_cross": 0.8981481481481481,
+  "cbramod_ft": 0.9398148148148149,
+  "cbramod_ea_cross": 0.9074074074074074,
+  "cbramod_ea_ft": 0.9027777777777777,
+  "labram_cross": 0.6064814814814815,
+  "labram_ft": 0.712962962962963
+ },
+ "sub-001": {
+  "cbramod_cross": 0.8148148148148149,
+  "cbramod_ft": 0.8101851851851851,
+  "cbramod_ea_cross": 0.6898148148148148,
+  "cbramod_ea_ft": 0.7777777777777778,
+  "labram_cross": 0.5972222222222222,
+  "labram_ft": 0.5648148148148148
+ },
+ "sub-003": {
+  "cbramod_cross": 0.8611111111111112,
+  "cbramod_ft": 0.9166666666666666,
+  "cbramod_ea_cross": 0.8518518518518519,
+  "cbramod_ea_ft": 0.8981481481481481,
+  "labram_cross": 0.7175925925925926,
+  "labram_ft": 0.7731481481481481
+ },
+ "sub-002": {
+  "cbramod_cross": 0.6018518518518519,
+  "cbramod_ft": 0.5925925925925926,
+  "cbramod_ea_cross": 0.5925925925925926,
+  "cbramod_ea_ft": 0.6296296296296297,
+  "labram_cross": 0.587962962962963,
+  "labram_ft": 0.47685185185185186
+ },
+ "sub-009": {
+  "cbramod_cross": 0.662037037037037,
+  "cbramod_ft": 0.8194444444444444,
+  "cbramod_ea_cross": 0.6805555555555556,
+  "cbramod_ea_ft": 0.8564814814814814,
+  "labram_cross": 0.5231481481481481,
+  "labram_ft": 0.537037037037037
+ },
+ "sub-005": {
+  "cbramod_cross": 0.5555555555555556,
+  "cbramod_ft": 0.6759259259259259,
+  "cbramod_ea_cross": 0.5740740740740741,
+  "cbramod_ea_ft": 0.6435185185185185,
+  "labram_cross": 0.5092592592592593,
+  "labram_ft": 0.5
+ }
+}
