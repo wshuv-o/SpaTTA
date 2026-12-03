@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "SpaTTA: Label-free personalization of EEG decoders in sensor and cortical space"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/wshuv-o/SpaTTA"
+authors:
+  - family-names: Suva
+    given-names: Md Wahiduzzaman
+    orcid: "https://orcid.org/0009-0007-6227-7282"
+  - family-names: Abha
+    given-names: Esm E Moula Chowdhury
+    orcid: "https://orcid.org/0009-0008-3776-2283"
+  - family-names: Sajin
+    given-names: Md. Imtiaj Alam
+    orcid: "https://orcid.org/0009-0009-2423-1835"
+  - family-names: Ahmed
+    given-names: Firoz
+    orcid: "https://orcid.org/0009-0003-0007-7294"
+preferred-citation:
+  type: article
+  title: "Label-Free Personalization of EEG Decoders in Sensor and Cortical Space"
+  journal: "IEEE Transactions on Neural Systems and Rehabilitation Engineering"
+  notes: "Submitted"
+  authors:
+    - family-names: Suva
+      given-names: Md Wahiduzzaman
+    - family-names: Abha
+      given-names: Esm E Moula Chowdhury
+    - family-names: Sajin
+      given-names: Md. Imtiaj Alam
+    - family-names: Ahmed
+      given-names: Firoz

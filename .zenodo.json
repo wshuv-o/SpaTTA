@@ -1,0 +1,13 @@
+{
+  "title": "SpaTTA: code, fold models and results for \"Label-Free Personalization of EEG Decoders in Sensor and Cortical Space\"",
+  "upload_type": "software",
+  "description": "PyTorch code, the five locked fold models and the per-participant result files for the paper \"Label-Free Personalization of EEG Decoders in Sensor and Cortical Space\" (IEEE Transactions on Neural Systems and Rehabilitation Engineering, submitted).",
+  "creators": [
+    {"name": "Suva, Md Wahiduzzaman", "affiliation": "American International University-Bangladesh", "orcid": "0009-0007-6227-7282"},
+    {"name": "Abha, Esm E Moula Chowdhury", "affiliation": "American International University-Bangladesh", "orcid": "0009-0008-3776-2283"},
+    {"name": "Sajin, Md. Imtiaj Alam", "affiliation": "American International University-Bangladesh", "orcid": "0009-0009-2423-1835"},
+    {"name": "Ahmed, Firoz", "affiliation": "American International University-Bangladesh", "orcid": "0009-0003-0007-7294"}
+  ],
+  "keywords": ["brain-computer interface", "electroencephalography", "test-time adaptation", "cross-subject decoding", "source imaging", "transfer learning"],
+  "license": "MIT"
+}
